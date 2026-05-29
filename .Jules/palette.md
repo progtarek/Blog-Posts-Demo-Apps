@@ -1,0 +1,3 @@
+## 2025-05-14 - [Accessibility & Feedback for Theme Toggling]
+**Learning:** Theme togglers often use emojis or icons that aren't descriptive for screen readers. Providing a dynamic `aria-label` that states the *target* state (e.g., "Switch to dark mode") is more intuitive than just "Toggle theme". Additionally, adding a smooth CSS transition on the theme variables prevents a jarring user experience during the state change.
+**Action:** Always check theme togglers for descriptive dynamic aria-labels and ensure global transitions are applied to theme-affected properties like background-color and color.
