@@ -1,0 +1,3 @@
+## 2024-05-29 - Dynamic ARIA Labels and Tooltips for Icon-Only Toggles
+**Learning:** For icon-only state toggle buttons (like a dark mode toggler with emojis), static `aria-label`s like "switch theme" are less helpful than dynamic ones that indicate the *action that will happen* (e.g., "Switch to dark theme"). Additionally, adding `title` matches the visual tooltip experience to the screen reader experience, and `aria-hidden="true"` on the emoji prevents redundant readout if screen readers try to guess the emoji.
+**Action:** Always use dynamic `aria-label` and `title` attributes on toggle buttons reflecting the next state, and ensure inner purely visual elements (like emojis or SVGs) are hidden from screen readers using `aria-hidden`.

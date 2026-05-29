@@ -1,9 +1,10 @@
 import React from 'react';
 import { render } from '@testing-library/react';
 import App from './App';
+import '@testing-library/jest-dom/extend-expect';
 
-test('renders learn react link', () => {
+test('renders header text', () => {
   const { getByText } = render(<App />);
-  const linkElement = getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  const textElement = getByText(/Awesome/i);
+  expect(textElement).toBeInTheDocument();
 });
