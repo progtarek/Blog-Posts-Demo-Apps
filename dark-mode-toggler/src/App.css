@@ -27,6 +27,7 @@ html{
   box-sizing: border-box;
   color: var(--text-color);
   background-color: var(--background-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .nav{
@@ -54,4 +55,19 @@ html{
   background-color: transparent;
   border: none;
   cursor: pointer;
+  padding: 5px;
+  border-radius: 4px;
+  transition: transform 0.2s ease;
+}
+
+.themetoggler:hover {
+  transform: scale(1.1);
+}
+
+.themetoggler:focus {
+  outline: none;
+}
+
+.themetoggler:focus-visible {
+  outline: 2px solid var(--text-color);
 }
