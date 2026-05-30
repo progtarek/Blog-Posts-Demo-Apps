@@ -1,0 +1,3 @@
+## 2025-05-15 - Accessible and Smooth Theme Toggling
+**Learning:** For icon-only buttons, placing the `aria-label` and `title` on the button itself while hiding the decorative icon (e.g., emoji) from screen readers with `aria-hidden="true"` provides a much better experience for both screen reader and mouse users. Additionally, a simple CSS transition on background and text color drastically improves the perceived quality of a theme switch.
+**Action:** Always apply `aria-label` to the interactive container of an icon, and include smooth transitions for theme-dependent properties like `background-color`.
