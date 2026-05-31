@@ -14,8 +14,13 @@ const ThemeToggler = () => {
     }
 
     return(
-        <button className="themetoggler" onClick={handleThemeToggle}>
-            <span role="img" aria-label="switch theme">
+        <button
+            className="themetoggler"
+            onClick={handleThemeToggle}
+            aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
+            title={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
+        >
+            <span role="img" aria-hidden="true">
               {theme === 'light'? '🌞' : '🔅'}
             </span>
         </button>
