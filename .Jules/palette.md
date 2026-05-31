@@ -1,0 +1,3 @@
+## 2025-05-14 - Theme Toggler Accessibility & Transitions
+**Learning:** For icon-only buttons, descriptive ARIA labels and titles should be on the button itself, while the icon should be hidden from screen readers to avoid redundant or confusing announcements. Adding smooth transitions for theme-dependent properties (background-color, color, border-color) significantly improves the perceived quality and "delight" of the UX.
+**Action:** Apply `aria-label`, `title`, and `aria-hidden="true"` pattern to all icon-only buttons. Use CSS `transition` for any theme-switching functionality to ensure a smooth visual experience.
